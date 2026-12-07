@@ -11,6 +11,9 @@
     ],
   },
   "files": [
+    { "path": "SnowSimulation.swift", "target-membership": [ "Snowfall/compile-sources" ] },
+    { "path": "SnowAccumulation.swift", "target-membership": [ "Snowfall/compile-sources" ] },
+    { "path": "SnowEngine.swift", "target-membership": [ "Snowfall/compile-sources" ] },
     { "kind": "folder", "path": "Snowfall", "target-membership": [ "Snowfall" ] },
     { "kind": "folder", "path": "SnowfallTests", "target-membership": [ "SnowfallTests" ] },
     { "kind": "folder", "path": "SnowfallUITests", "target-membership": [ "SnowfallUITests" ] },
